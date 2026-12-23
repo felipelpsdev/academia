@@ -13,7 +13,7 @@ Node.js 18 ou superior e MariaDB 10.6 ou superior.
 
 ## Como executar
 ```bash
-git clone https://github.com/felipelpsdev/academia/)
+git clone https://github.com/felipelpsdev/academia/
 cd academia
 ```
 No MariaDB (como root, ex.: `sudo mariadb`):
