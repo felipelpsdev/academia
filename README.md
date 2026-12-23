@@ -36,7 +36,7 @@ cd frontend
 npm install
 npm start
 ```
-API: http://localhost:3000/api e front-end: http://localhost:5173
+API: http://localhost:3001/api e front-end: http://localhost:5173
 
 ## Usuários de teste
 | E-mail | Senha | Perfil |
